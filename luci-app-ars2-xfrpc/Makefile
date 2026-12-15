@@ -11,7 +11,7 @@ define Package/luci-app-ars2-xfrpc
   CATEGORY:=LuCI
   SUBMENU:=3. Applications
   TITLE:=ARS2 xfrpc LuCI interface
-  DEPENDS:=+xfrpc +luci-base +!luci-app-xfrpc
+  DEPENDS:=+xfrpc +luci-base
   CONFLICTS:=luci-app-xfrpc
   PKGARCH:=all
 endef

@@ -4,7 +4,7 @@
 
 ## 软件包
 
-- `luci-app-ars2-xfrpc` 提供 ARS2 的 xfrpc Lua CBI 页面。它依赖 `xfrpc` 和 `luci-base`，并通过 `CONFLICTS` 和 APK 负依赖排除上游 `luci-app-xfrpc`。
+- `luci-app-ars2-xfrpc` 提供 ARS2 的 xfrpc Lua CBI 页面。它依赖 `xfrpc` 和 `luci-base`，并通过 `CONFLICTS` 排除上游 `luci-app-xfrpc`。`0ct/ars2` 的构建补丁把该列表转换为 APK 负依赖。
 
 ## 引用此 Feed
 
